@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crimson 2048 – 5 × 5</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>2048</h1>
+      <p class="sub">Merge matching tiles on a bigger 5 × 5 board.</p>
+    </div>
+    <div class="scores">
+      <div class="box"><small>Score</small><b id="score">0</b></div>
+      <div class="box"><small>Best</small><b id="best">0</b></div>
+    </div>
+  </header>
+
+  <div class="bar">
+    <p>Reach 1,000 points and keep going.</p>
+    <button id="restart" type="button">New game</button>
+  </div>
+
+  <div class="board" id="board">
+    <div class="cells" id="cells"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="over" id="over" hidden>
+      <h2>Game over</h2>
+      <p id="final"></p>
+      <button id="again" type="button">Play again</button>
+    </div>
+  </div>
+
+  <p class="hint">Use the arrow keys or W A S D. On a phone, swipe on the board.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
